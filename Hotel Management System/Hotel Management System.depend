@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1772610637 source:c:\users\terrence\documents\hotel management system\main.cpp
+	<iostream>
+	<vector>
+
